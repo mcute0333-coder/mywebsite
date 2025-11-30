@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bright English Tutor — Репетитор английского</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--accent-1:#ff6b6b;--accent-2:#ffd166;--accent-3:#6be3ff}
+    body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    .neon{filter:drop-shadow(0 6px 16px rgba(99,102,241,0.25))}
+    /* playful rotated cards */
+    .card-tilt{transform: rotate(-2deg)}
+    @media (min-width:1024px){.card-tilt{transform: rotate(-4deg)}}
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-white via-amber-50 to-sky-50 text-slate-800">
+  <!-- Header / Hero -->
+  <header class="max-w-6xl mx-auto p-6 lg:p-12">
+    <nav class="flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-500 to-pink-400 flex items-center justify-center text-white text-xl font-extrabold">EN</div>
+        <div>
+          <h1 class="text-xl font-extrabold tracking-tight">Bright English — Репетитор Людмила</h1>
+          <p class="text-sm text-slate-600">Весело. Эффективно. Для детей и подростков.</p>
+        </div>
+      </div>
+      <a href="#contact" class="inline-flex items-center gap-2 bg-gradient-to-r from-[var(--accent-1)] to-[var(--accent-2)] text-white px-4 py-2 rounded-full shadow-lg hover:scale-105 transform transition">Записаться ✨</a>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6 lg:p-12 grid lg:grid-cols-2 gap-8 items-center">
+    <section class="space-y-6">
+      <div class="inline-flex items-center gap-3 p-2 rounded-full bg-white/60 backdrop-blur-sm shadow card-tilt">
+        <span class="text-2xl">🎒</span>
+        <div>
+          <div class="text-xs uppercase font-semibold text-slate-700">Для кого</div>
+          <div class="text-sm text-slate-600">Дети 4–12 лет, подростки, подготовка к контрольным</div>
+        </div>
+      </div>
+
+      <h2 class="text-4xl lg:text-5xl font-extrabold leading-tight neon">Английский, который хочется учить</h2>
+      <p class="text-lg text-slate-700">Весёлые уроки с играми, песнями и короткими проектами. Индивидуальный подход — прогресс уже через несколько занятий.</p>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="p-4 bg-white rounded-2xl shadow-md">
+          <h3 class="font-semibold">🎯 Цели</h3>
+          <ul class="mt-2 text-sm text-slate-600 list-disc list-inside">
+            <li>Уверенное говорение</li>
+            <li>Чтение и аудирование</li>
+            <li>Подготовка к школе и контрольным</li>
+          </ul>
+        </div>
+        <div class="p-4 rounded-2xl shadow-md bg-gradient-to-tr from-[var(--accent-3)]/30 to-white">
+          <h3 class="font-semibold">🧩 Формат</h3>
+          <p class="mt-2 text-sm text-slate-600">Онлайн или очно. 30–60 минут, 1–3 раза в неделю. Пробное занятие — 20 минут бесплатно.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-3 mt-4">
+        <a href="#contact" class="px-5 py-3 rounded-full bg-[linear-gradient(90deg,#6be3ff,#ffd166)] shadow-lg font-semibold hover:scale-105 transform transition">Записаться на пробное</a>
+        <a href="#programs" class="px-5 py-3 rounded-full border border-slate-200 bg-white font-semibold">Посмотреть программы</a>
+      </div>
+
+      <div class="mt-6 p-4 rounded-xl bg-white/70 shadow-sm">
+        <strong class="text-slate-800">⭐ Отзывы родителей</strong>
+        <p class="text-sm text-slate-600 mt-2">"Мой сын заговорил уже через месяц! Уроки — как игра, прогресс виден." — Анна, мама</p>
+      </div>
+    </section>
+
+    <!-- Right column: colorful card with features -->
+    <aside class="relative">
+      <div class="absolute -right-8 -top-8 w-48 h-48 rounded-3xl bg-gradient-to-br from-pink-300 to-indigo-300 opacity-40 blur-3xl"></div>
+      <div class="p-8 bg-white rounded-3xl shadow-2xl card-tilt">
+        <div class="flex items-center gap-4">
+          <div class="w-16 h-16 rounded-xl bg-[var(--accent-1)]/10 flex items-center justify-center text-3xl">👩‍🏫</div>
+          <div>
+            <h4 class="font-bold">Людмила — ваш репетитор</h4>
+            <p class="text-sm text-slate-600">Опыт работы с детьми, веселые методики, индивидуальные планы.</p>
+          </div>
+        </div>
+
+        <ul class="mt-6 space-y-3">
+          <li class="flex items-start gap-3">
+            <div class="mt-1">✅</div>
+            <div>
+              <div class="font-semibold">Игровой подход</div>
+              <div class="text-sm text-slate-600">Игры, песни, флеш-карты — всё для мотивации.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-1">📈</div>
+            <div>
+              <div class="font-semibold">Прогресс-карта</div>
+              <div class="text-sm text-slate-600">Короткие отчеты и домашние задания с понятной системой баллов.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-1">🕒</div>
+            <div>
+              <div class="font-semibold">Гибкий график</div>
+              <div class="text-sm text-slate-600">Подстраиваюсь под ваш режим: утро, день или вечер.</div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#contact" class="flex-1 text-center py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-pink-400 text-white font-semibold">Записаться</a>
+          <a href="#samples" class="flex-1 text-center py-3 rounded-xl border border-dashed border-slate-200 font-semibold">Примеры уроков</a>
+        </div>
+      </div>
+
+      <div class="mt-6 text-sm text-slate-600">
+        <p>Работаю с детьми разных уровней — от начинающих до уверенных. Пробный урок бесплатный.</p>
+      </div>
+    </aside>
+
+    <!-- Programs section -->
+    <section id="programs" class="lg:col-span-2 mt-8">
+      <h3 class="text-2xl font-extrabold">Программы</h3>
+      <div class="mt-4 grid md:grid-cols-3 gap-4">
+        <div class="p-4 rounded-2xl bg-white shadow">
+          <h4 class="font-semibold">Starter (4–7 лет)</h4>
+          <p class="text-sm text-slate-600">Игры, песни, CVC-слова, базовая лексика.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white shadow">
+          <h4 class="font-semibold">Primary (8–11 лет)</h4>
+          <p class="text-sm text-slate-600">Говорение, чтение, простые тексты, подготовка к школе.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white shadow">
+          <h4 class="font-semibold">Teen Boost</h4>
+          <p class="text-sm text-slate-600">Разговорный английский, проекты, подготовка к экзаменам.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="lg:col-span-2 mt-8">
+      <h3 class="text-2xl font-extrabold">Контакты</h3>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <div class="p-6 bg-gradient-to-br from-white via-amber-50 to-sky-50 rounded-2xl shadow">
+          <p class="text-sm text-slate-700">Почта: <a href="mailto:youremail@example.com" class="font-semibold text-slate-800">youremail@example.com</a></p>
+          <p class="text-sm text-slate-700 mt-2">Телефон: <a href="tel:+1234567890" class="font-semibold text-slate-800">+1 (234) 567-890</a></p>
+          <p class="text-sm text-slate-700 mt-2">Онлайн: Zoom / Google Meet</p>
+          <div class="mt-4">
+            <strong class="text-slate-800">График:</strong>
+            <ul class="text-sm text-slate-600 mt-1">
+              <li>Пн–Пт: 9:00–19:00</li>
+              <li>Сб: 10:00–15:00</li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="p-6 bg-white rounded-2xl shadow" action="mailto:youremail@example.com" method="post" enctype="text/plain">
+          <label class="block text-sm font-medium text-slate-700">Ваше имя</label>
+          <input name="name" class="mt-2 mb-3 w-full p-3 rounded-lg border border-slate-200" placeholder="Анна" required>
+
+          <label class="block text-sm font-medium text-slate-700">E-mail или телефон</label>
+          <input name="contact" class="mt-2 mb-3 w-full p-3 rounded-lg border border-slate-200" placeholder="email@example.com или +7..." required>
+
+          <label class="block text-sm font-medium text-slate-700">Сообщение</label>
+          <textarea name="message" rows="3" class="mt-2 mb-3 w-full p-3 rounded-lg border border-slate-200" placeholder="Хочу пробный урок..." required></textarea>
+
+          <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-[var(--accent-1)] to-[var(--accent-3)] text-white font-semibold">Отправить</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="lg:col-span-2 mt-12 text-center text-sm text-slate-500">© <span id="year"></span> Bright English — Все права защищены</footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
